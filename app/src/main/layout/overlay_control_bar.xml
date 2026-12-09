@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootControlBar"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_floating_bar"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingHorizontal="10dp"
+    android:paddingVertical="8dp">
+
+    <!-- Drag Handle -->
+    <TextView
+        android:id="@+id/btnDragBar"
+        android:layout_width="28dp"
+        android:layout_height="36dp"
+        android:gravity="center"
+        android:text="⋮⋮"
+        android:textColor="#B0BEC5"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <!-- Play / Pause Toggle -->
+    <TextView
+        android:id="@+id/btnPlayPause"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="4dp"
+        android:background="@drawable/bg_big_blue_circle"
+        android:gravity="center"
+        android:text="▶"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <!-- Add Click Point -->
+    <TextView
+        android:id="@+id/btnAddClick"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_marginStart="6dp"
+        android:gravity="center"
+        android:text="+●"
+        android:textColor="@color/white"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <!-- Add Swipe Gesture -->
+    <TextView
+        android:id="@+id/btnAddSwipe"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_marginStart="4dp"
+        android:gravity="center"
+        android:text="+↗"
+        android:textColor="#FFB74D"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <!-- Remove Last Point -->
+    <TextView
+        android:id="@+id/btnRemoveLast"
+        android:layout_width="34dp"
+        android:layout_height="36dp"
+        android:layout_marginStart="4dp"
+        android:gravity="center"
+        android:text="−"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <!-- Close Overlay -->
+    <TextView
+        android:id="@+id/btnCloseOverlay"
+        android:layout_width="34dp"
+        android:layout_height="36dp"
+        android:layout_marginStart="4dp"
+        android:gravity="center"
+        android:text="✕"
+        android:textColor="#EF5350"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+</LinearLayout>
